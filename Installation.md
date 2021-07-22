@@ -9,7 +9,7 @@ from source:
 ```sh
 git clone git@github.com:cividi/frictionless-geo.git
 cd frictionless-geo
-make install_fork
+make install
 ```
 
-If you want to install via `make install` you need to install psycopg2 and make sure that the required dependencies are installed on your system, see https://www.psycopg.org/docs/install.html#prerequisites.
+Note: Make sure that the required dependencies for psycopg2 are installed on your system, see https://www.psycopg.org/docs/install.html#prerequisites.
